@@ -1,1 +1,4 @@
 /.idea
+/community_pulse/migrations/alembic.ini
+/community_pulse/instance/
+/community_pulse/migrations/
